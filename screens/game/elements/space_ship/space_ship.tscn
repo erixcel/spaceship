@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cew731ymy6cck"]
+
+[ext_resource type="Script" uid="uid://bco7bvg35hf77" path="res://screens/game/elements/space_ship/space_ship.gd" id="1_jh3jt"]
+[ext_resource type="Texture2D" uid="uid://cdx74i82lwofg" path="res://assets/images/space_ship.png" id="1_k6mee"]
+[ext_resource type="AudioStream" uid="uid://x1che0s6g2fi" path="res://assets/audio/shot.mp3" id="2_shot_audio"]
+[ext_resource type="AudioStream" path="res://assets/audio/damage.mp3" id="3_damage_audio"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_186pn"]
+radius = 16.0
+
+[node name="SpaceShip" type="CharacterBody2D"]
+collision_layer = 2
+script = ExtResource("1_jh3jt")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_k6mee")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2)
+shape = SubResource("CircleShape2D_186pn")
+
+[node name="ShotSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_shot_audio")
+
+[node name="DamageSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_damage_audio")

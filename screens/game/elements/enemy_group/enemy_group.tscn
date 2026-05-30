@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://f1c2mo3r7snn"]
+
+[ext_resource type="Script" uid="uid://ciko6mf10j37t" path="res://screens/game/elements/enemy_group/enemy_group.gd" id="1_1c4wc"]
+[ext_resource type="PackedScene" uid="uid://bbmspky0nvucp" path="res://screens/game/elements/enemy/enemy.tscn" id="1_qg0c1"]
+
+[node name="EnemyGroup" type="Node2D" unique_id=158958252 groups=["enemy_group"]]
+script = ExtResource("1_1c4wc")
+
+[node name="Enemy" parent="." unique_id=1298039443 instance=ExtResource("1_qg0c1")]
+position = Vector2(30, 27)
+
+[node name="Enemy2" parent="." unique_id=418761891 instance=ExtResource("1_qg0c1")]
+position = Vector2(60, 27)
+
+[node name="Enemy3" parent="." unique_id=537284299 instance=ExtResource("1_qg0c1")]
+position = Vector2(90, 27)
+
+[node name="Enemy4" parent="." unique_id=1006482362 instance=ExtResource("1_qg0c1")]
+position = Vector2(120, 27)
+
+[node name="Enemy5" parent="." unique_id=229723657 instance=ExtResource("1_qg0c1")]
+position = Vector2(150, 27)
+
+[node name="Enemy6" parent="." unique_id=436153487 instance=ExtResource("1_qg0c1")]
+position = Vector2(180, 27)
+
+[node name="Enemy7" parent="." unique_id=1044831428 instance=ExtResource("1_qg0c1")]
+position = Vector2(47, 55)
+
+[node name="Enemy8" parent="." unique_id=1761900057 instance=ExtResource("1_qg0c1")]
+position = Vector2(77, 55)
+
+[node name="Enemy9" parent="." unique_id=268849711 instance=ExtResource("1_qg0c1")]
+position = Vector2(107, 55)
+
+[node name="Enemy10" parent="." unique_id=1152592550 instance=ExtResource("1_qg0c1")]
+position = Vector2(137, 55)
+
+[node name="Enemy11" parent="." unique_id=1519719086 instance=ExtResource("1_qg0c1")]
+position = Vector2(167, 55)
+
+[node name="Enemy12" parent="." unique_id=1069262609 instance=ExtResource("1_qg0c1")]
+position = Vector2(197, 55)
+
+[node name="BlockTimer" type="Timer" parent="." unique_id=183602114]
+wait_time = 0.2
+one_shot = true
+
+[node name="ShotTimer" type="Timer" parent="." unique_id=993934428]
+wait_time = 3.0
+autostart = true
+
+[connection signal="timeout" from="ShotTimer" to="." method="_on_shot_timer_timeout"]
