@@ -27,8 +27,3 @@ A **Space Invaders** clone built with **Godot 4.4**, recreating the classic arca
 ### Run Locally
 
 To run the project on your local machine using Godot:
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/Hernandez712/SpaceInvaders-Godot.git
